@@ -1,5 +1,7 @@
 # Ngày Xửa Ngày Xưa
 
+https://xiumal.itch.io/onceuponatime
+
 Game hẹn hò 2D mô phỏng đời sống (dating sim), lấy bối cảnh một ngôi làng cổ tích chỉ hiện ra trong một năm. Bạn có đúng **40 ngày, đủ bốn mùa** (mỗi mùa 10 ngày) để làm quen bảy cô gái, mỗi người là một câu chuyện cổ tích chưa có hồi kết. Đêm giao thừa cuối năm, con đường mây hiện ra, và câu chuyện của bạn kết thúc theo cách bạn đã sống.
 
 Đồ họa vẽ hoàn toàn bằng code theo phong cách sách truyện cổ tích hoài cổ (vintage, giấy cũ, khung viền vàng, chữ đầu trang được tô trang trí kiểu Phục Hưng). Nhạc cũng tự tổng hợp, kiểu hộp nhạc và đàn lute.
